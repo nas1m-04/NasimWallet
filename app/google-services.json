@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1070368980658",
+    "project_id": "mobilewallet-79fbd",
+    "storage_bucket": "mobilewallet-79fbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070368980658:android:fa630db7739a6af3c0d3ab",
+        "android_client_info": {
+          "package_name": "tj.todo.nasimwallet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoBN8b3wIh8DAuTEZelslcglXWGxVJopI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
